@@ -723,6 +723,13 @@
           "year": 2024,
           "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coauhs.jpg",
           "igdb": 214414
+        },
+        {
+          "id": "shadow-warrior-2-d3a8",
+          "name": "Shadow Warrior 2",
+          "year": 2016,
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavqn.jpg",
+          "igdb": 11064
         }
       ]
     },
@@ -877,189 +884,6 @@
       ]
     }
   ],
-  "unranked": [
-    {
-      "id": "devil-may-cry-4-special-edition-ce66",
-      "name": "Devil May Cry 4: Special Edition",
-      "year": 2015,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbuu.jpg",
-      "igdb": 20022
-    },
-    {
-      "id": "devil-may-cry-5-220f",
-      "name": "Devil May Cry 5",
-      "year": 2019,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rb4.jpg",
-      "igdb": 76253
-    },
-    {
-      "id": "dying-light-6a7e",
-      "name": "Dying Light",
-      "year": 2015,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yq.jpg",
-      "igdb": 3042
-    },
-    {
-      "id": "forza-horizon-5-9dbe",
-      "name": "Forza Horizon 5",
-      "year": 2021,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ofx.jpg",
-      "igdb": 141503
-    },
-    {
-      "id": "god-of-war-3fbd",
-      "name": "God of War",
-      "year": 2018,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkt6.jpg",
-      "igdb": 19560
-    },
-    {
-      "id": "grand-theft-auto-iv-1860",
-      "name": "Grand Theft Auto IV",
-      "year": 2008,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbv.jpg",
-      "igdb": 731
-    },
-    {
-      "id": "grand-theft-auto-the-trilogy-the-definit-9898",
-      "name": "Grand Theft Auto: The Trilogy - The Definitive Edition",
-      "year": 2021,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yx.jpg",
-      "igdb": 53070
-    },
-    {
-      "id": "half-life-ff3d",
-      "name": "Half-Life",
-      "year": 1998,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2ea.jpg",
-      "igdb": 231
-    },
-    {
-      "id": "half-life-alyx-8580",
-      "name": "Half-Life: Alyx",
-      "year": 2020,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co87vg.jpg",
-      "igdb": 126098
-    },
-    {
-      "id": "horizon-zero-dawn-14c4",
-      "name": "Horizon Zero Dawn",
-      "year": 2017,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-      "igdb": 11156
-    },
-    {
-      "id": "i-g-i-2-covert-strike-9827",
-      "name": "I.G.I.-2: Covert Strike",
-      "year": 2003,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r8d.jpg",
-      "igdb": 8559
-    },
-    {
-      "id": "just-cause-4-6aae",
-      "name": "Just Cause 4",
-      "year": 2018,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27or.jpg",
-      "igdb": 103261
-    },
-    {
-      "id": "l-a-noire-7ea2",
-      "name": "L.A. Noire",
-      "year": 2011,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ldn.jpg",
-      "igdb": 109
-    },
-    {
-      "id": "mafia-definitive-edition-73b9",
-      "name": "Mafia: Definitive Edition",
-      "year": 2020,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26vl.jpg",
-      "igdb": 134070
-    },
-    {
-      "id": "metal-gear-solid-v-ground-zeroes-f6e6",
-      "name": "Metal Gear Solid V: Ground Zeroes",
-      "year": 2014,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v88.jpg",
-      "igdb": 5328
-    },
-    {
-      "id": "need-for-speed-most-wanted-00ce",
-      "name": "Need for Speed: Most Wanted",
-      "year": 2012,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20a5.jpg",
-      "igdb": 3193
-    },
-    {
-      "id": "prey-e69d",
-      "name": "Prey",
-      "year": 2017,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9aoh.jpg",
-      "igdb": 19531
-    },
-    {
-      "id": "prototype-11f3",
-      "name": "Prototype",
-      "year": 2009,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ql2.jpg",
-      "igdb": 570
-    },
-    {
-      "id": "quantum-break-5922",
-      "name": "Quantum Break",
-      "year": 2016,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8gsr.jpg",
-      "igdb": 3750
-    },
-    {
-      "id": "red-dead-redemption-2-bc59",
-      "name": "Red Dead Redemption 2",
-      "year": 2018,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-      "igdb": 25076
-    },
-    {
-      "id": "resident-evil-4-210a",
-      "name": "Resident Evil 4",
-      "year": 2005,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2wki.jpg",
-      "igdb": 145191
-    },
-    {
-      "id": "resident-evil-6-c67d",
-      "name": "Resident Evil 6",
-      "year": 2012,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobgod.jpg",
-      "igdb": 1082
-    },
-    {
-      "id": "marvel-s-spider-man-f2b9",
-      "name": "Marvel's Spider-Man",
-      "year": 2018,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-      "igdb": 19565
-    },
-    {
-      "id": "starfield-a61f",
-      "name": "Starfield",
-      "year": 2023,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39vv.jpg",
-      "igdb": 96437
-    },
-    {
-      "id": "tom-clancy-s-ghost-recon-wildlands-1d25",
-      "name": "Tom Clancy's Ghost Recon: Wildlands",
-      "year": 2017,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ku7.jpg",
-      "igdb": 11171
-    },
-    {
-      "id": "shadow-of-the-tomb-raider-2943",
-      "name": "Shadow of the Tomb Raider",
-      "year": 2018,
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vcn.jpg",
-      "igdb": 37777
-    }
-  ],
-  "updated": "2026-11-04T06:16:02.706Z"
+  "unranked": [],
+  "updated": "2026-11-12T07:52:02.781Z"
 }
