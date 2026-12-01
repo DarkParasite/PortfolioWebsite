@@ -262,13 +262,6 @@
           "igdb": 113598
         },
         {
-          "id": "dmc-devil-may-cry-9a03",
-          "name": "DmC: Devil May Cry",
-          "year": 2013,
-          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u77.jpg",
-          "igdb": 1254
-        },
-        {
           "id": "dishonored-da7f",
           "name": "Dishonored",
           "year": 2012,
@@ -416,20 +409,6 @@
           "igdb": 46986
         },
         {
-          "id": "tomb-raider-93d7",
-          "name": "Tomb Raider",
-          "year": 2013,
-          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbu.jpg",
-          "igdb": 1164
-        },
-        {
-          "id": "warhammer-40-000-space-marine-81b1",
-          "name": "Warhammer 40,000: Space Marine",
-          "year": 2011,
-          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tx9.jpg",
-          "igdb": 578
-        },
-        {
           "id": "watch-dogs-6e64",
           "name": "Watch Dogs",
           "year": 2014,
@@ -536,6 +515,13 @@
           "igdb": 1979
         },
         {
+          "id": "warhammer-40-000-space-marine-81b1",
+          "name": "Warhammer 40,000: Space Marine",
+          "year": 2011,
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tx9.jpg",
+          "igdb": 578
+        },
+        {
           "id": "bulletstorm-8ec0",
           "name": "Bulletstorm",
           "year": 2011,
@@ -585,11 +571,25 @@
           "igdb": 517
         },
         {
+          "id": "dmc-devil-may-cry-9a03",
+          "name": "DmC: Devil May Cry",
+          "year": 2013,
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u77.jpg",
+          "igdb": 1254
+        },
+        {
           "id": "f-e-a-r-3-a63f",
           "name": "F.E.A.R. 3",
           "year": 2011,
           "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1utt.jpg",
           "igdb": 514
+        },
+        {
+          "id": "tomb-raider-93d7",
+          "name": "Tomb Raider",
+          "year": 2013,
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbu.jpg",
+          "igdb": 1164
         },
         {
           "id": "ghostrunner-0175",
@@ -892,5 +892,5 @@
     }
   ],
   "unranked": [],
-  "updated": "2026-12-01T07:11:43.940Z"
+  "updated": "2026-12-01T07:13:03.665Z"
 }
