@@ -491,6 +491,13 @@
           "year": 2017,
           "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l7l.jpg",
           "igdb": 7603
+        },
+        {
+          "id": "phantom-blade-zero-2dc7",
+          "name": "Phantom Blade Zero",
+          "year": 2026,
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cococe.jpg",
+          "igdb": 250618
         }
       ]
     },
@@ -885,5 +892,5 @@
     }
   ],
   "unranked": [],
-  "updated": "2026-11-12T07:52:02.781Z"
+  "updated": "2026-12-01T07:11:43.940Z"
 }
