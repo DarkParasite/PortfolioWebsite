@@ -164,6 +164,8 @@
     button.cover:hover .cover-name, button.cover:focus-visible .cover-name { @apply opacity-100; }
 
     .tier-badge { @apply inline-flex items-center font-mono text-xs font-semibold px-2 py-0.5 rounded text-black; }
+    .want-badge { @apply bg-zinc-900 text-white; }
+    .want-grid { @apply p-3 sm:p-4 gap-2 sm:gap-3; }
 
     /* Popup (<dialog class="modal">) */
     .modal { @apply p-0 m-auto w-[calc(100%-2rem)] max-w-xl rounded-lg shadow-2xl bg-white text-gray-900 overflow-hidden; }
@@ -185,6 +187,11 @@
     .tier-items.editable:empty::before { content: 'drop games here'; @apply mx-auto font-mono text-xs text-zinc-600; }
     .cover-ghost { @apply opacity-30; }
     .tier-ghost { @apply opacity-50; }
+
+    .want-tray { @apply rounded-lg border border-zinc-800 bg-zinc-950 p-3 text-white shadow-md; --cover-w: 4rem; }
+    @screen sm { .want-tray { --cover-w: 5rem; } }
+    .want-tray .tier-items { @apply bg-zinc-900 rounded p-2; min-height: calc(var(--cover-w) * 374 / 264 + 1rem); }
+    .want-tray .tier-items.editable:empty::before { content: 'add or drop games you want to play later'; @apply text-zinc-500; }
 
     .unranked-tray { @apply rounded-lg border-2 border-dashed border-gray-300 bg-white p-3; --cover-w: 4rem; }
     @screen sm { .unranked-tray { --cover-w: 5rem; } }

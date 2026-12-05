@@ -117,6 +117,7 @@ function normalize(d) {
         intro: d.intro || '',
         tiers: (d.tiers?.length ? d.tiers : defaultTiers()).map(t => ({ caption: '', ...t, games: t.games || [] })),
         unranked: d.unranked || [],
+        wantToPlay: d.wantToPlay || [],
     };
 }
 
@@ -138,12 +139,12 @@ async function loadData() {
     }
 }
 
-const listOf = id => (id === 'unranked' ? data.unranked : data.tiers.find(t => t.id === id).games);
-const allGames = () => [...data.tiers.flatMap(t => t.games), ...data.unranked];
-const listName = id => (id === 'unranked' ? 'Unranked' : `${data.tiers.find(t => t.id === id).label} tier`);
+const listOf = id => (id === 'unranked' ? data.unranked : id === 'wantToPlay' ? data.wantToPlay : data.tiers.find(t => t.id === id).games);
+const allGames = () => [...data.tiers.flatMap(t => t.games), ...data.wantToPlay, ...data.unranked];
+const listName = id => (id === 'unranked' ? 'Unranked' : id === 'wantToPlay' ? 'Want to Play' : `${data.tiers.find(t => t.id === id).label} tier`);
 
 function findGame(id) {
-    for (const listId of ['unranked', ...data.tiers.map(t => t.id)]) {
+    for (const listId of ['unranked', 'wantToPlay', ...data.tiers.map(t => t.id)]) {
         const list = listOf(listId);
         const index = list.findIndex(g => g.id === id);
         if (index >= 0) return { game: list[index], listId, list, index };
@@ -186,6 +187,7 @@ function render() {
             <div class="tier-items editable" data-list="${esc(tier.id)}">${tier.games.map(tile).join('')}</div>
             <div class="tier-handle" title="Drag to reorder"><i class="fa-solid fa-grip-vertical"></i></div>
         </div>`).join('');
+    $('#want-to-play').innerHTML = data.wantToPlay.map(tile).join('');
     $('#unranked').innerHTML = data.unranked.map(tile).join('');
 
     renderTargets();
@@ -227,6 +229,7 @@ function renderTargets() {
     const select = $('#add-target');
     const current = select.value || 'unranked';
     select.innerHTML = `<option value="unranked">Unranked</option>`
+        + `<option value="wantToPlay">Want to Play</option>`
         + data.tiers.map(t => `<option value="${esc(t.id)}">${esc(t.label)} tier${t.caption ? ` · ${esc(t.caption)}` : ''}</option>`).join('');
     select.value = [...select.options].some(o => o.value === current) ? current : 'unranked';
 }
@@ -248,7 +251,7 @@ $('#add-tier').addEventListener('click', () => {
     openTier(tier.id);
 });
 
-for (const area of [$('#board'), $('#unranked')]) {
+for (const area of [$('#board'), $('#want-to-play'), $('#unranked')]) {
     area.addEventListener('click', e => {
         const game = e.target.closest('[data-game]');
         if (game) return openGame(game.dataset.game);
@@ -405,6 +408,7 @@ function openGame(id) {
     $('#gd-year').value = game.year || '';
     $('#gd-note').value = game.note || '';
     $('#gd-tier').innerHTML = `<option value="unranked">Unranked</option>`
+        + `<option value="wantToPlay">Want to Play</option>`
         + data.tiers.map(t => `<option value="${esc(t.id)}">${esc(t.label)}${t.caption ? ` · ${esc(t.caption)}` : ''}</option>`).join('');
     $('#gd-tier').value = listId;
     renderGameCover();

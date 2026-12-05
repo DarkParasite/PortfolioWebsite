@@ -143,8 +143,13 @@ async function save(env, { data, sha, uploads = [] }) {
 function validate(data) {
     const bad = () => { throw httpError(400, 'Bad tier list data'); };
     if (!data || typeof data !== 'object' || !Array.isArray(data.tiers) || !Array.isArray(data.unranked)) bad();
+    if (data.wantToPlay !== undefined && !Array.isArray(data.wantToPlay)) bad();
 
-    const games = [...data.tiers.flatMap(t => (Array.isArray(t?.games) ? t.games : bad())), ...data.unranked];
+    const games = [
+        ...data.tiers.flatMap(t => (Array.isArray(t?.games) ? t.games : bad())),
+        ...data.unranked,
+        ...(data.wantToPlay || []),
+    ];
     for (const g of games) {
         if (!g || typeof g.id !== 'string' || typeof g.name !== 'string') bad();
         if (g.cover && !(g.cover.startsWith('https://') || UPLOAD_PATH.test(g.cover))) bad();

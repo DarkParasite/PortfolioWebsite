@@ -82,6 +82,14 @@
                 <div id="board" class="tier-board mt-4"></div>
                 <button id="add-tier" type="button" class="btn-ghost mt-3"><i class="fa-solid fa-plus text-xs"></i> add tier</button>
 
+                <div class="want-tray mt-6">
+                    <div class="flex items-baseline justify-between mb-2">
+                        <h2 class="font-semibold">Want to Play</h2>
+                        <span class="font-mono text-xs text-zinc-400">// shown below the tier list</span>
+                    </div>
+                    <div id="want-to-play" class="tier-items editable" data-list="wantToPlay"></div>
+                </div>
+
                 <div class="unranked-tray mt-6">
                     <div class="flex items-baseline justify-between mb-2">
                         <h2 class="font-semibold">Unranked</h2>
@@ -172,13 +180,13 @@
                         <input id="gd-year" class="input" type="number" min="1950" max="2100">
                     </div>
                     <div>
-                        <label class="field-label" for="gd-tier">tier</label>
+                        <label class="field-label" for="gd-tier">tier / list</label>
                         <select id="gd-tier" class="input"></select>
                     </div>
                 </div>
                 <div>
                     <label class="field-label" for="gd-note">note <span class="text-gray-400">// shown when someone clicks the cover</span></label>
-                    <textarea id="gd-note" class="input" rows="4" maxlength="2000" placeholder="Why it's in this tier…"></textarea>
+                    <textarea id="gd-note" class="input" rows="4" maxlength="2000" placeholder="Why it's here…"></textarea>
                 </div>
             </div>
         </div>
