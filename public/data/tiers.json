@@ -892,6 +892,56 @@
     }
   ],
   "unranked": [],
-  "wantToPlay": [],
-  "updated": "2026-12-01T07:13:03.665Z"
+  "wantToPlay": [
+    {
+      "id": "god-of-war-iii-67ba",
+      "name": "God of War III",
+      "year": 2010,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3koi.jpg",
+      "igdb": 499
+    },
+    {
+      "id": "shadow-of-the-colossus-ae9f",
+      "name": "Shadow of the Colossus",
+      "year": 2012,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ijk.jpg",
+      "igdb": 139896
+    },
+    {
+      "id": "astro-bot-6011",
+      "name": "Astro Bot",
+      "year": 2024,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
+      "igdb": 303811
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time-b21b",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "year": 2026,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg",
+      "igdb": 405460
+    },
+    {
+      "id": "bloodborne-a26a",
+      "name": "Bloodborne",
+      "year": 2015,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob99l.jpg",
+      "igdb": 7334
+    },
+    {
+      "id": "red-dead-redemption-2-312b",
+      "name": "Red Dead Redemption 2",
+      "year": 2018,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
+      "igdb": 25076
+    },
+    {
+      "id": "what-remains-of-edith-finch-b100",
+      "name": "What Remains of Edith Finch",
+      "year": 2017,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbj.jpg",
+      "igdb": 11233
+    }
+  ],
+  "updated": "2026-12-05T12:29:46.161Z"
 }
