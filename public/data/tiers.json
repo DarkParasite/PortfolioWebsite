@@ -891,14 +891,7 @@
       ]
     }
   ],
-  "unranked": [
-    {
-      "id": "codename-rain-dd83",
-      "name": "Codename: Rain",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxl6.jpg",
-      "igdb": 434466
-    }
-  ],
+  "unranked": [],
   "wantToPlay": [
     {
       "id": "god-of-war-iii-67ba",
@@ -948,7 +941,13 @@
       "year": 2017,
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbj.jpg",
       "igdb": 11233
+    },
+    {
+      "id": "codename-rain-dd83",
+      "name": "Codename: Rain",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxl6.jpg",
+      "igdb": 434466
     }
   ],
-  "updated": "2026-12-17T13:55:26.216Z"
+  "updated": "2026-12-17T13:55:37.228Z"
 }
