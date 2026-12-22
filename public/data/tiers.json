@@ -947,7 +947,34 @@
       "name": "Codename: Rain",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxl6.jpg",
       "igdb": 434466
+    },
+    {
+      "id": "fable-b569",
+      "name": "Fable",
+      "year": 2027,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
+      "igdb": 92550
+    },
+    {
+      "id": "tides-of-annihilation-2816",
+      "name": "Tides of Annihilation",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs8o.jpg",
+      "igdb": 331212
+    },
+    {
+      "id": "genigods-nezha-c2d1",
+      "name": "Genigods: Nezha",
+      "year": 2028,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocswp.jpg",
+      "igdb": 387656
+    },
+    {
+      "id": "ananta-0dc2",
+      "name": "Ananta",
+      "year": 2027,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
+      "igdb": 262712
     }
   ],
-  "updated": "2026-12-17T13:55:37.228Z"
+  "updated": "2026-12-22T12:38:11.052Z"
 }
